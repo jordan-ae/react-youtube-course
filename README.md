@@ -120,4 +120,3 @@ Check the terminal for red error messages, and open your browser's developer con
 ---
 
 Happy coding! If you get stuck, read the error message carefully — it almost always tells you which file and line to look at. 💜
-# react-youtube-course

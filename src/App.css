@@ -1,0 +1,12 @@
+.main-content {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  background: #0f0f0f;
+  min-height: calc(100svh - 56px);
+}
+
+.content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
